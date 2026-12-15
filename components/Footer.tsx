@@ -1,70 +1,52 @@
 import Link from "next/link";
-import { MapPin, Phone, Mail, Linkedin, Facebook, Globe } from "lucide-react";
+import { MapPin, Phone, Mail } from "lucide-react";
+
+const heading = "mb-4 text-sm font-semibold text-teal-300";
+const link = "transition-colors hover:text-white";
 
 export default function Footer() {
   return (
-    <footer className="bg-secondary dark:bg-black text-white pt-16 pb-8 border-t border-slate-200 dark:border-slate-800">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
-          <div className="space-y-4">
-            <div className="flex items-center gap-3 mb-4">
-              <img src="/logo_white.png" alt="MARKOMED logo" className="h-8 w-auto" />
-              <span className="text-xl font-bold tracking-widest">MARKO MED</span>
-            </div>
-            <p className="text-gray-400 text-sm">
-              Partenerul tău de încredere în tehnologie medicală de avangardă.
+    <footer className="border-t border-slate-200 bg-slate-900 pb-8 pt-16 text-white dark:border-slate-800 dark:bg-black">
+      <div className="mx-auto max-w-7xl px-6">
+        <div className="mb-12 grid grid-cols-1 gap-12 md:grid-cols-3">
+          <div>
+            <img src="/logo_white.png" alt="MARKO MED" className="mb-4 h-8 w-auto" />
+            <p className="max-w-xs text-sm text-slate-300">
+              Distribuitor de lasere și echipamente medicale din Europa, pentru medicii din România.
             </p>
           </div>
 
           <div>
-            <h5 className="text-primary font-bold uppercase tracking-wider text-sm mb-4">Link-uri Rapide</h5>
-            <ul className="space-y-2 text-sm text-gray-400">
-              <li><Link href="/about" className="hover:text-white transition-colors">Despre Noi</Link></li>
-              <li><Link href="/catalog" className="hover:text-white transition-colors">Portofoliu Produse</Link></li>
-              <li><a href="#" className="hover:text-white transition-colors">Evenimente</a></li>
-              <li><Link href="/contact" className="hover:text-white transition-colors">Contact</Link></li>
+            <h2 className={heading}>Navigare</h2>
+            <ul className="space-y-2 text-sm text-slate-300">
+              <li><Link href="/about" className={link}>Despre noi</Link></li>
+              <li><Link href="/catalog" className={link}>Produse</Link></li>
+              <li><Link href="/partners" className={link}>Furnizori</Link></li>
+              <li><Link href="/contact" className={link}>Contact</Link></li>
             </ul>
           </div>
 
           <div>
-            <h5 className="text-primary font-bold uppercase tracking-wider text-sm mb-4">Contact</h5>
-            <ul className="space-y-3 text-sm text-gray-400">
+            <h2 className={heading}>Contact</h2>
+            <ul className="space-y-3 text-sm text-slate-300">
               <li className="flex items-start gap-3">
-                <MapPin size={18} className="mt-0.5 text-primary" />
-                <span>Strada I. Văcărescu, Nr. 19, ap. 4,<br/>300182 Timișoara, România</span>
+                <MapPin size={18} className="mt-0.5 shrink-0 text-teal-300" aria-hidden="true" />
+                <span>Strada I. Văcărescu, Nr. 19, ap. 4,<br />300182 Timișoara, România</span>
               </li>
               <li className="flex items-center gap-3">
-                <Phone size={18} className="text-primary" />
-                <a href="tel:+40729991663" className="hover:text-white transition-colors">0729 991 663</a>
+                <Phone size={18} className="shrink-0 text-teal-300" aria-hidden="true" />
+                <a href="tel:+40729991663" className={link}>0729 991 663</a>
               </li>
               <li className="flex items-center gap-3">
-                <Mail size={18} className="text-primary" />
-                <a href="mailto:office@markomed.ro" className="hover:text-white transition-colors">office@markomed.ro</a>
+                <Mail size={18} className="shrink-0 text-teal-300" aria-hidden="true" />
+                <a href="mailto:office@markomed.ro" className={link}>office@markomed.ro</a>
               </li>
             </ul>
-          </div>
-
-          <div>
-            <h5 className="text-primary font-bold uppercase tracking-wider text-sm mb-4">Newsletter</h5>
-            <p className="text-xs text-gray-400 mb-4">Abonează-te pentru noutăți din industria laserelor medicale.</p>
-            <form className="flex gap-2" onSubmit={(e) => e.preventDefault()}>
-              <input type="email" placeholder="Email-ul tău" className="w-full bg-white/10 border border-white/20 rounded px-3 py-2 text-sm text-white focus:outline-none focus:border-primary placeholder-gray-500" />
-              <button className="bg-primary hover:bg-primary-hover text-white px-4 py-2 rounded text-sm transition-colors">OK</button>
-            </form>
           </div>
         </div>
 
-        <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+        <div className="border-t border-white/10 pt-8 text-xs text-slate-400">
           <p>© {new Date().getFullYear()} MARKO MED. Toate drepturile rezervate.</p>
-          <div className="flex gap-6 mt-4 md:mt-0 items-center">
-            <a href="#" className="hover:text-white">Termeni și condiții</a>
-            <a href="#" className="hover:text-white">Politica de confidențialitate</a>
-            <div className="flex gap-4 ml-4">
-              <Facebook size={16} className="cursor-pointer hover:text-white" />
-              <Linkedin size={16} className="cursor-pointer hover:text-white" />
-              <Globe size={16} className="cursor-pointer hover:text-white" />
-            </div>
-          </div>
         </div>
       </div>
     </footer>

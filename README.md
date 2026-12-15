@@ -34,3 +34,12 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Admin (`/admin`)
+
+The admin lives in this same app, behind a Supabase login (`proxy.ts` redirects signed-out visitors to `/admin/login`).
+
+1. Run `supabase/migrations/0001_init.sql`, then `supabase/seed.sql`, in the Supabase SQL editor.
+2. Auth → Users → create a user, then run `insert into public.administratori (utilizator_id) values ('<that user uuid>');`
+3. Put `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` in `.env`.
+4. `npm run dev` → http://localhost:3000/admin
