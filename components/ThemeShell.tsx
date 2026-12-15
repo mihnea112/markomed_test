@@ -19,6 +19,9 @@ export default function ThemeShell({ children }: { children: React.ReactNode }) 
     else root.classList.remove("dark");
   }, [darkMode]);
 
+  // The admin area has its own layout; no public navbar/footer.
+  if (pathname.startsWith("/admin")) return <>{children}</>;
+
   return (
     <div className="min-h-screen flex flex-col font-sans">
       <Navbar darkMode={darkMode} toggleDarkMode={() => setDarkMode((v) => !v)} />
