@@ -47,7 +47,7 @@ const fields = ["Dermatologie", "Chirurgie Plastică", "Ginecologie", "Medicină
 
 const partners = [
   { name: "Biolitec", country: "Germania", style: "font-bold text-blue-800" },
-  { name: "RIBCAP", country: "Elveția", style: "font-bold text-slate-800" },
+  { name: "RIBCAP", country: "Belgia", style: "font-bold text-slate-800" },
   { name: "elicina", country: "Chile", style: "font-bold text-green-800" },
   { name: "INVITALIS", country: "Germania", style: "font-bold text-blue-900" },
   { name: "NOUVAG", country: "Elveția", style: "font-bold text-teal-700" },
