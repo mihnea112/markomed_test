@@ -80,6 +80,16 @@ function toProduct(r: Row): Product {
   };
 }
 
+// Listed first, in this order: lasers, then other equipment. Consumables and the rest follow.
+const FEATURED = [
+  "leonardo-duster", "leonardo-dual-200", "leonardo-dual-100", "leonardo-dual-45", "leonardo-mini", "leonardo-mini-blue",
+  "reger-morcellator-shaver", "leonardo-depthcontrol", "elves-smart-pullback",
+];
+export const featuredRank = (p: Product) => {
+  const i = FEATURED.indexOf(p.slug);
+  return i === -1 ? FEATURED.length : i;
+};
+
 export async function fetchProducts(brandSlug?: string): Promise<Product[]> {
   const { data, error } = await supabase
     .from("produse")
@@ -90,9 +100,9 @@ export async function fetchProducts(brandSlug?: string): Promise<Product[]> {
     console.error("fetchProducts", error.message);
     return [];
   }
-  // Products that can be bought directly come first; offer-only ones after. Array.sort is stable,
+  // Featured products first, then those that can be bought directly, then offer-only ones. Array.sort is stable,
   // so each group keeps the newest-first order from the query.
-  const all = (data as unknown as Row[]).map(toProduct).sort((a, b) => Number(b.type === "purchasable") - Number(a.type === "purchasable"));
+  const all = (data as unknown as Row[]).map(toProduct).sort((a, b) => featuredRank(a) - featuredRank(b) || Number(b.type === "purchasable") - Number(a.type === "purchasable"));
   return brandSlug ? all.filter((p) => p.brandSlug === brandSlug) : all;
 }
 

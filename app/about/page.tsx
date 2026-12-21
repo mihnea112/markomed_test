@@ -3,11 +3,11 @@ import Link from "next/link";
 export const metadata = {
   title: "Despre noi",
   description:
-    "Povestea MARKO MED: dedicare, inovație și excelență medicală. De peste 20 de ani, conectăm tehnologia de mâine cu nevoile de astăzi.",
+    "Povestea MARKO MED: dedicare, inovație și excelență medicală. De 20 de ani, conectăm tehnologia de mâine cu nevoile de astăzi.",
 };
 
 const facts = [
-  ["2003", "anul înființării"],
+  ["2006", "anul înființării"],
   ["20+ ani", "de experiență continuă"],
   ["500+", "clinici partenere"],
 ];
@@ -35,7 +35,7 @@ export default function AboutPage() {
         <div className={`${wrap} relative py-24 md:py-36`}>
           <h1 className="text-5xl md:text-7xl font-semibold">Povestea noastră</h1>
           <p className="mt-8 max-w-2xl text-xl md:text-2xl leading-relaxed text-slate-100">
-            Dedicare, inovație și excelență medicală. De peste 20 de ani, MARKO MED este partenerul
+            Dedicare, inovație și excelență medicală. De 20 de ani, MARKO MED este partenerul
             de încredere al medicilor din România, conectând tehnologia de mâine cu nevoile de
             astăzi.
           </p>
@@ -57,9 +57,9 @@ export default function AboutPage() {
         <h2 className={h2}>De la viziune la prezență în clinici</h2>
         <div className="mt-12 grid overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-700 lg:grid-cols-2">
           <article className="bg-white dark:bg-surface-dark p-8 md:p-12">
-            <h3 className="font-semibold text-4xl text-accent">2003</h3>
+            <h3 className="font-semibold text-4xl text-accent">2006</h3>
             <p className={`mt-5 text-lg ${body}`}>
-              Înființată în anul 2003, compania MARKO MED a pornit la drum cu un scop clar: să
+              Înființată în anul 2006, compania MARKO MED a pornit la drum cu un scop clar: să
               reducă decalajul tehnologic dintre clinicile din Occident și cele din România. Într-o
               perioadă în care tehnologia laser era o raritate, noi am ales să fim pionieri și să
               educăm piața.

@@ -35,7 +35,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Phone size={18} className="shrink-0 text-teal-300" aria-hidden="true" />
-                <a href="tel:+40729991663" className={link}>0729 991 663</a>
+                <a href="tel:+40723174945" className={link}>0723 174 945</a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={18} className="shrink-0 text-teal-300" aria-hidden="true" />

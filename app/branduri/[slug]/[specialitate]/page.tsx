@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { ChevronRight, Download } from "lucide-react";
 import ProductMiniCard from "@/components/ProductMiniCard";
 import { fetchBrand, fetchSpecialties, fetchSpecialty, youtubeEmbed } from "@/lib/branduri";
-import { fetchProducts } from "@/lib/products";
+import { featuredRank, fetchProducts } from "@/lib/products";
 
 export const revalidate = 60;
 
@@ -26,7 +26,7 @@ export default async function SpecialtyPage({ params }: Props) {
   if (!spec) notFound();
 
   const [others, all] = await Promise.all([fetchSpecialties(brand.id), fetchProducts()]);
-  const products = spec.productIds.map((id) => all.find((p) => p.id === id)).filter((p): p is NonNullable<typeof p> => !!p);
+  const products = spec.productIds.map((id) => all.find((p) => p.id === id)).filter((p): p is NonNullable<typeof p> => !!p).sort((a, b) => featuredRank(a) - featuredRank(b));
   const paragraphs = (spec.howItWorks ?? "").split(/\n\s*\n/).filter(Boolean);
 
   return (

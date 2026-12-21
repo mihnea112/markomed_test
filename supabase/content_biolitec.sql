@@ -20,7 +20,7 @@ Platforma de bază este familia de lasere LEONARDO®, cu lungimi de undă care p
 Mai jos găsești domeniile medicale în care sunt folosite soluțiile Biolitec, cu explicații despre cum funcționează tehnologia în fiecare dintre ele. MARKO MED este distribuitorul Biolitec în România.$t$
 where slug = 'biolitec';
 
-update public.branduri set tara = 'Elveția', ordine = 2, descriere_scurta = 'Căști de protecție medicală, combinând siguranța cu un design modern și confortabil pentru pacienți.' where slug = 'ribcap';
+update public.branduri set tara = 'Belgia', ordine = 2, descriere_scurta = 'Căști de protecție medicală, combinând siguranța cu un design modern și confortabil pentru pacienți.' where slug = 'ribcap';
 update public.branduri set tara = 'Chile', ordine = 3, descriere_scurta = 'Dermatocosmetică naturală pe bază de extract de melc, pentru regenerarea pielii și îngrijirea cicatricilor.' where slug = 'elicina';
 update public.branduri set tara = 'Germania', ordine = 4, descriere_scurta = 'Sisteme de terapie prin masaj și wellness medical, dedicate recuperării și relaxării musculare.' where slug = 'invitalis';
 update public.branduri set tara = 'Elveția', ordine = 5, descriere_scurta = 'Echipamente de precizie pentru chirurgie dentară și medicală: motoare chirurgicale, pompe de infiltrare și accesorii.' where slug = 'nouvag';
@@ -37,7 +37,7 @@ from b, (values
 -- 1. Flebologie
 ('flebologie', 'Flebologie', 'Ablația endovenoasă cu laser (EVLT) pentru venele varicoase',
  $t$Soluții laser pentru tratamentul minim invaziv al varicelor: vene safene mari și mici, vene tributare, perforante și recidive.$t$,
- $t$În ablația endovenoasă cu laser (EVLT, numită și ELVA), o fibră optică subțire este introdusă în vena insuficientă, sub ghidaj ecografic. Energia laser încălzește peretele venei, care se închide, iar sângele este redirecționat spre venele sănătoase. Procedura se face fără incizii mari.
+ $t$În ablația endovenoasă cu laser (EVLT, numită și EVLA), o fibră optică subțire este introdusă în vena insuficientă, sub ghidaj ecografic. Energia laser încălzește peretele venei, care se închide, iar sângele este redirecționat spre venele sănătoase. Procedura se face fără incizii mari.
 
 Fibrele ELVeS® Radial® emit energia circular, la 360°, nu doar la vârful fibrei. Peretele venei este astfel încălzit uniform. Varianta cu două inele (2ring) împarte energia în două zone de emisie. Fibrele există în mai multe diametre (de la 1,2 mm), iar accesul se poate face prin introducer de 4–6 Fr sau prin puncție directă cu ac de 13–16 G.
 
@@ -54,7 +54,7 @@ Laserele LEONARDO® permit alegerea lungimii de undă (de exemplu 1470 nm, 1940 
   'Mobilizare rapidă după procedură'],
  $t$[
   {"intrebare":"Ce este tratamentul endovenos cu laser (EVLT)?","raspuns":"Este o procedură minim invazivă în care energia laser închide venele insuficiente. Se reduc astfel simptomele precum greutatea, edemul și varicele vizibile."},
-  {"intrebare":"Ce diferență este între EVLT, ELVA și ELVeS®?","raspuns":"EVLT și ELVA sunt denumiri echivalente pentru ablația endovenoasă cu laser. ELVeS® este sistemul de tratament Biolitec, format din laser, fibră radială și accesorii."},
+  {"intrebare":"Ce diferență este între EVLT, EVLA și ELVeS®?","raspuns":"EVLT și EVLA sunt denumiri echivalente pentru ablația endovenoasă cu laser. ELVeS® este sistemul de tratament Biolitec, format din laser, fibră radială și accesorii."},
   {"intrebare":"Ce vene pot fi tratate?","raspuns":"Vena safenă mare și mică, venele tributare, perforantele, bonturile și recidivele."},
   {"intrebare":"Cum se compară cu chirurgia clasică?","raspuns":"Laserul evită inciziile mari, scurtează de obicei recuperarea, iar pacienții pot merge imediat după procedură. Eligibilitatea se stabilește prin ecografie duplex."},
   {"intrebare":"Rămân substanțe chimice în organism?","raspuns":"Nu. Spre deosebire de adezivi sau spuma sclerozantă, laserul folosește doar energie luminoasă."},

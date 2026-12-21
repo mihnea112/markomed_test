@@ -69,10 +69,10 @@ export default function ContactPage() {return (
                       <div>
                         <p className="text-sm text-slate-600 dark:text-slate-300">Telefon</p>
                         <a
-                          href="tel:+40729991663"
+                          href="tel:+40723174945"
                           className="font-medium text-slate-900 dark:text-white hover:text-accent transition-colors"
                         >
-                          0729 991 663
+                          0723 174 945
                         </a>
                       </div>
                     </div>
