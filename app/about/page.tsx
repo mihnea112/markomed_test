@@ -30,7 +30,7 @@ export default function AboutPage() {
   return (
     <div>
       <header className="relative overflow-hidden bg-slate-950 text-white">
-        <div aria-hidden="true" className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/bg.png')" }} />
+        <div aria-hidden="true" className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/bg.webp')" }} />
         <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-slate-950/95 via-slate-950/80 to-slate-950/50" />
         <div className={`${wrap} relative py-24 md:py-36`}>
           <h1 className="text-5xl md:text-7xl font-semibold">Povestea noastră</h1>

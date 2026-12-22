@@ -6,6 +6,8 @@ import ThemeShell from "@/components/ThemeShell";
 const manrope = Manrope({ subsets: ["latin", "latin-ext"], variable: "--font-manrope" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://markomed.ro"),
+  alternates: { canonical: "./" },
   title: { default: "MARKO MED", template: "%s | MARKO MED" },
   description: "Tehnologie medicală de avangardă — MARKO MED",
 };

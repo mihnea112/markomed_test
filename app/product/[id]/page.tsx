@@ -1,5 +1,5 @@
 import Link from "next/link";
-import ProductDetailClient from "@/components/ProductDetailClient";
+import { notFound } from "next/navigation";
 import BuyControls from "@/components/BuyControls";
 import { fetchProduct } from "@/lib/products";
 import { fetchProductSpecialties } from "@/lib/branduri";
@@ -10,13 +10,15 @@ export const revalidate = 60;
 
 export async function generateMetadata({ params }: Props) {
   const { id } = await params;
-  return { title: (await fetchProduct(id))?.name ?? "LEONARDO® Mini Dual" };
+  const product = await fetchProduct(id);
+  if (!product) notFound();
+  return { title: product.name, description: (product.shortDesc ?? product.desc)?.slice(0, 160) };
 }
 
 export default async function ProductPage({ params }: Props) {
   const { id } = await params;
   const product = await fetchProduct(id);
-  if (!product) return <ProductDetailClient productId={id} />;
+  if (!product) notFound();
   const specialties = await fetchProductSpecialties(product.id);
 
   return (

@@ -12,7 +12,7 @@ export default function ContactPage() {return (
         <section className="bg-slate-900 text-white py-20 relative overflow-hidden">
           <div
             className="absolute inset-0 bg-cover bg-center"
-            style={{ backgroundImage: "url('/bg.png')" }}
+            style={{ backgroundImage: "url('/bg.webp')" }}
           />
           <div className="absolute inset-0 bg-black/60 backdrop-blur-[2px]"></div>
 
