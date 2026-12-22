@@ -23,6 +23,7 @@ export default function Footer() {
               <li><Link href="/catalog" className={link}>Produse</Link></li>
               <li><Link href="/partners" className={link}>Furnizori</Link></li>
               <li><Link href="/contact" className={link}>Contact</Link></li>
+              <li><Link href="/protectie-date" className={link}>Protecția datelor</Link></li>
             </ul>
           </div>
 

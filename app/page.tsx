@@ -86,7 +86,7 @@ export default async function HomePage() {
       {/* 1. Hero: the original banner (background, logo), with the product named in the h1 */}
       <section className="relative flex min-h-[85vh] items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img src="/bg.png" alt="" className="h-full w-full object-cover" />
+          <img src="/bg.webp" alt="" className="h-full w-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-slate-950/70 to-slate-950/90" />
         </div>
         <div className="relative z-10 mx-auto flex max-w-5xl flex-col items-center px-6 py-16 text-center text-white">
